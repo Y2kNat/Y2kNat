@@ -16,7 +16,7 @@
 
 ---
 
-##  𝕊𝕠𝕓𝕣𝕖 𝕞𝕚𝕞
+##  𝚂𝚘𝚋𝚛𝚎 𝚖𝚒𝚖
 <p>
 🥋 <b>Atleta Olímpico de Taekwondo</b><br>
 🧠 <b>Bi Campeão Paulista de Matemática</b><br>
@@ -43,21 +43,21 @@
 
 ---
 
-## 𝕊𝕥𝕣𝕖𝕒𝕜
+## 𝚂𝚝𝚛𝚎𝚊𝚔
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Y2kNat&theme=dark&hide_border=true"/>
 </p>
 
 ---
 
-## 𝔸𝕥𝕚𝕧𝕚𝕕𝕒𝕕𝕖
+## 𝙰𝚝𝚒𝚟𝚒𝚍𝚊𝚍𝚎
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Y2kNat&theme=github-dark&hide_border=true"/>
 </p>
 
 ---
 
-## 𝕆𝕓𝕛𝕖𝕥𝕚𝕧𝕠𝕤
+## 𝙾𝚋𝚓𝚎𝚝𝚒𝚟𝚘𝚜
 - 🚀 Evoluir como desenvolvedor fullstack  
 - 🧠 Aprimorar lógica e performance  
 - 🥋 Evoluir no Taekwondo competitivo  
@@ -78,6 +78,7 @@
     <img src="https://img.shields.io/badge/Discord-Y2k_Nat-2E2E2E?style=for-the-badge&logo=discord&logoColor=white">
   </a>
 </p>
+
 ---
 
 <p align="center">
